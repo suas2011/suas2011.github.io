@@ -380,33 +380,33 @@
       margin-top: 6px;
     }
 
-    /* INTERNATIONAL EDUCATION POSTER */
+    /* INTERNATIONAL EDUCATION */
 
     .international-section {
-      background: linear-gradient(145deg, #073f43, #086c68, #123e50);
-      border: 1px solid #b9c8ce;
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 18px;
-      padding: clamp(20px, 4vw, 38px);
+      padding: 22px;
       text-align: center;
-      box-shadow: 0 10px 30px rgba(12, 54, 65, 0.15);
+      box-shadow: var(--shadow);
     }
 
     .international-section h2 {
-      color: #ffffff;
-      font-size: clamp(22px, 3vw, 29px);
-      margin: 0 0 8px;
+      color: var(--text);
+      font-size: clamp(21px, 3vw, 27px);
+      margin: 0 0 6px;
     }
 
     .international-section .section-description {
-      color: #d5e1e5;
-      font-size: 14px;
-      margin: 0 auto 25px;
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 auto 18px;
       max-width: 700px;
     }
 
     .poster-image-link {
       display: block;
-      max-width: 650px;
+      max-width: 620px;
       margin: auto;
     }
 
@@ -414,9 +414,9 @@
       display: block;
       width: 100%;
       height: auto;
-      border: 2px solid #c5d0d5;
+      border: 1px solid var(--border);
       border-radius: 10px;
-      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 8px 22px rgba(26, 39, 70, 0.10);
       transition: transform .25s ease;
     }
 
@@ -425,35 +425,195 @@
     }
 
     .international-motto {
-      color: #ffffff;
-      font-size: 25px;
+      color: #244a7c;
+      font-size: 23px;
       font-weight: 800;
-      letter-spacing: 2px;
-      margin: 24px 0 5px;
+      letter-spacing: 1px;
+      margin: 17px 0 3px;
     }
 
     .international-tagline {
-      color: #d2dce0;
-      font-size: 14px;
-      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 15px;
     }
 
     .poster-view-button {
       display: inline-block;
-      padding: 12px 24px;
-      border: 1px solid #d0dce1;
+      padding: 10px 20px;
+      border: 1px solid #d5ddeb;
       border-radius: 10px;
-      background: linear-gradient(135deg, #dce4e8, #aebdc5);
-      color: #123e48;
+      background: #f4f6fa;
+      color: #243c66;
       text-decoration: none;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 800;
       transition: background .2s, transform .2s;
     }
 
     .poster-view-button:hover {
-      background: #ffffff;
+      background: #e8edf7;
       transform: translateY(-2px);
+    }
+
+    /* WHATSAPP CHANNELS */
+
+    .whatsapp-intro {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 20px;
+      max-width: 850px;
+    }
+
+    .official-channel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      padding: 25px;
+      margin-bottom: 24px;
+      background: linear-gradient(120deg, #f0faf4, #ffffff);
+      border: 1px solid #cce8d8;
+      border-radius: 17px;
+      box-shadow: var(--shadow);
+    }
+
+    .official-channel-content {
+      display: flex;
+      align-items: center;
+      gap: 17px;
+      min-width: 0;
+    }
+
+    .whatsapp-large-icon {
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      flex-shrink: 0;
+      border-radius: 17px;
+      background: #dff5e8;
+      color: #16845b;
+      font-size: 29px;
+    }
+
+    .official-channel h3 {
+      margin: 0 0 5px;
+      font-size: 18px;
+    }
+
+    .official-channel p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .official-channel .resource-button {
+      flex-shrink: 0;
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    .channel-category {
+      margin-top: 25px;
+    }
+
+    .channel-category-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 13px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .channel-category-heading h3 {
+      margin: 0;
+      font-size: 17px;
+    }
+
+    .channel-category-heading span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .channel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .channel-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px;
+      min-width: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      transition: transform .2s, box-shadow .2s, border-color .2s;
+    }
+
+    .channel-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+      border-color: #b8d9c6;
+    }
+
+    .channel-info {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .channel-icon {
+      display: grid;
+      place-items: center;
+      width: 39px;
+      height: 39px;
+      flex-shrink: 0;
+      border-radius: 11px;
+      background: #eaf8f0;
+      color: #16845b;
+      font-size: 19px;
+    }
+
+    .channel-info h4 {
+      margin: 0 0 2px;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .channel-info p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .channel-join {
+      flex-shrink: 0;
+      color: #16845b;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .channel-join:hover {
+      text-decoration: underline;
+    }
+
+    .channel-note {
+      margin-top: 20px;
+      padding: 13px 15px;
+      background: #f6f8fb;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      color: var(--muted);
+      font-size: 12px;
     }
 
     /* SKILLS */
@@ -966,6 +1126,19 @@
       .international-motto {
         font-size: 21px;
       }
+
+      .official-channel {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .official-channel .resource-button {
+        width: 100%;
+      }
+
+      .channel-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 480px) {
@@ -989,6 +1162,14 @@
 
       .section-heading h2 {
         font-size: 19px;
+      }
+
+      .channel-card {
+        align-items: flex-start;
+      }
+
+      .channel-join {
+        padding-top: 10px;
       }
     }
 
@@ -1040,6 +1221,10 @@
 
           <a href="#international-education">
             <span class="nav-icon">🌐</span> International Education
+          </a>
+
+          <a href="#whatsapp-channels">
+            <span class="nav-icon">💬</span> WhatsApp Channels
           </a>
 
           <a href="#skills">
@@ -1258,6 +1443,309 @@
 
           </a>
 
+        </div>
+
+      </section>
+
+      <!-- WHATSAPP LEARNING CHANNELS -->
+
+      <section id="whatsapp-channels" class="section">
+
+        <div class="section-heading">
+          <div>
+            <h2>WhatsApp Learning Channels</h2>
+            <p>Follow The CS Academy for academic updates and learning resources.</p>
+          </div>
+        </div>
+
+        <p class="whatsapp-intro">
+          Explore the official The CS Academy channel and subject-specific
+          channels for School Education, Cambridge International,
+          IB Diploma Programme, and Sindh Board Class XI and XII.
+          Follow the channels relevant to your studies to receive
+          educational announcements, learning materials and updates.
+        </p>
+
+        <!-- OFFICIAL CHANNEL -->
+
+        <div class="official-channel">
+
+          <div class="official-channel-content">
+
+            <div class="whatsapp-large-icon" aria-hidden="true">💬</div>
+
+            <div>
+              <h3>The CS Academy | Official</h3>
+              <p>
+                The central channel for official announcements,
+                educational updates, new resources and academy news.
+              </p>
+            </div>
+
+          </div>
+
+          <a class="resource-button whatsapp-button"
+             href="https://whatsapp.com/channel/0029VbERAqd1dAw42oowL53e"
+             target="_blank"
+             rel="noopener noreferrer">
+            Follow Official Channel ↗
+          </a>
+
+        </div>
+
+        <!-- SCHOOL EDUCATION -->
+
+        <div class="channel-category">
+
+          <div class="channel-category-heading">
+            <h3>🏫 School Education</h3>
+            <span>Grades 9–10</span>
+          </div>
+
+          <div class="channel-grid">
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">📘</div>
+                <div>
+                  <h4>Grade 9</h4>
+                  <p>School Education</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbE5f2c9WtCAYfDKOq3N"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">📗</div>
+                <div>
+                  <h4>Grade 10</h4>
+                  <p>School Education</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbENFF39sBI6y4IsXZ0a"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- CAMBRIDGE INTERNATIONAL -->
+
+        <div class="channel-category">
+
+          <div class="channel-category-heading">
+            <h3>🌐 Cambridge International</h3>
+            <span>Computer Science</span>
+          </div>
+
+          <div class="channel-grid">
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">💻</div>
+                <div>
+                  <h4>O Level Computer Science 2210</h4>
+                  <p>Cambridge O Level</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029Vb9ncpDGJP8D774vWC11"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">💻</div>
+                <div>
+                  <h4>IGCSE Computer Science 0478</h4>
+                  <p>Cambridge IGCSE</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbE9mGdHgZWhSvf84S04"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">📘</div>
+                <div>
+                  <h4>AS Level Computer Science 9618</h4>
+                  <p>Cambridge International AS Level</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbDmm9k1t90l7xfgne3P"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">📕</div>
+                <div>
+                  <h4>A Level Computer Science 9618</h4>
+                  <p>Cambridge International A Level</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbEZYQWEquiJRucJ6S3w"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- IB DIPLOMA PROGRAMME -->
+
+        <div class="channel-category">
+
+          <div class="channel-category-heading">
+            <h3>🎓 IB Diploma Programme</h3>
+            <span>Digital Society & Computer Science</span>
+          </div>
+
+          <div class="channel-grid">
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">🌍</div>
+                <div>
+                  <h4>Digital Society SL</h4>
+                  <p>IB Diploma Programme</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbENKNpAu3aV8ZBxXL0t"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">🌍</div>
+                <div>
+                  <h4>Digital Society HL</h4>
+                  <p>IB Diploma Programme</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbDx4909mrGcECqSqF2n"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">🖥️</div>
+                <div>
+                  <h4>Computer Science SL</h4>
+                  <p>IB Diploma Programme</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbE1FDm8fewqw7TAqo1H"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">🖥️</div>
+                <div>
+                  <h4>Computer Science HL</h4>
+                  <p>IB Diploma Programme</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbEYCeXKbYMTcY0iOm2G"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- SINDH BOARD CLASS XI AND XII -->
+
+        <div class="channel-category">
+
+          <div class="channel-category-heading">
+            <h3>📚 Sindh Board</h3>
+            <span>Class XI & XII</span>
+          </div>
+
+          <div class="channel-grid">
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">📘</div>
+                <div>
+                  <h4>Computer Science Grade XI</h4>
+                  <p>Class XI Learning Channel</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbDiFHfLikg8dpmofW3T"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+            <article class="channel-card">
+              <div class="channel-info">
+                <div class="channel-icon">📗</div>
+                <div>
+                  <h4>Computer Science Grade XII</h4>
+                  <p>Class XII Learning Channel</p>
+                </div>
+              </div>
+              <a class="channel-join"
+                 href="https://whatsapp.com/channel/0029VbDfYZNIyPtOaEhLct2x"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Follow ↗
+              </a>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="channel-note">
+          <strong>Note:</strong> These are WhatsApp Channels for educational
+          updates and announcements, not discussion groups. Additional
+          subject and qualification channels can be added as they become
+          available.
         </div>
 
       </section>
@@ -1621,7 +2109,7 @@
                href="https://whatsapp.com/channel/0029VbDiFHfLikg8dpmofW3T"
                target="_blank"
                rel="noopener noreferrer">
-              Join Class XI WhatsApp Channel ↗
+              Follow Class XI WhatsApp Channel ↗
             </a>
 
           </article>
@@ -1644,7 +2132,7 @@
                href="https://whatsapp.com/channel/0029VbDfYZNIyPtOaEhLct2x"
                target="_blank"
                rel="noopener noreferrer">
-              Join Class XII WhatsApp Channel ↗
+              Follow Class XII WhatsApp Channel ↗
             </a>
 
           </article>
@@ -1939,8 +2427,8 @@
             <span class="contact-icon" aria-hidden="true">💬</span>
 
             <div>
-              <h3>Class XI WhatsApp</h3>
-              <p>Computer Science Grade XI Channel</p>
+              <h3>Class XI WhatsApp Channel</h3>
+              <p>Computer Science Grade XI</p>
             </div>
 
           </a>
@@ -1955,8 +2443,8 @@
             <span class="contact-icon" aria-hidden="true">💬</span>
 
             <div>
-              <h3>Class XII WhatsApp</h3>
-              <p>Computer Science Grade XII Channel</p>
+              <h3>Class XII WhatsApp Channel</h3>
+              <p>Computer Science Grade XII</p>
             </div>
 
           </a>
@@ -2013,7 +2501,6 @@
   </div>
 
   <script>
-
     // Update the copyright year automatically.
 
     document.getElementById("current-year").textContent =
@@ -2036,7 +2523,6 @@
       });
 
     });
-
   </script>
 
 </body>
